@@ -16,4 +16,4 @@
 !*.xdc
 
 # Whitelist ipRepo
-!ipRepo/*
+!ipRepo/**
