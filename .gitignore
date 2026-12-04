@@ -14,6 +14,7 @@
 !*.md
 !*.tcl
 !*.xdc
+!*.c
 
 # Whitelist ipRepo
 !ipRepo/**
